@@ -1,0 +1,1 @@
+Monday 6/28/2021 - Finished the diagram. I'm not used to planning things out, I usually go into coding right away so I'm learning. Tomorrow, I'm going google database diagrams, because I haven't done one since my college years. 
